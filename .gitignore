@@ -1,0 +1,10 @@
+out/
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/
+*.csv
+*.xlsx
+.DS_Store
+.pytest_cache/
